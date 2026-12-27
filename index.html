@@ -110,6 +110,16 @@
     grid-column:1/-1;text-align:center;color:var(--ink-3);
     font-size:14px;padding:56px 0;
   }
+  /* ===== 扫码下单 ===== */
+  .qrs{max-width:1080px;margin:0 auto;padding:10px 16px 0}
+  .qrs h2{font-size:16px;font-weight:700;text-align:center;margin:14px 0 12px}
+  .qr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .qr-card{background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:12px;text-align:center;text-decoration:none;color:inherit;display:block}
+  .qr-card img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff;border-radius:10px}
+  .qr-card span{display:block;margin-top:8px;font-size:13px;color:var(--ink-2)}
+  .qrs .tip{text-align:center;color:var(--ink-3);font-size:12px;margin-top:10px}
+  @media(max-width:420px){.qr-grid{gap:8px}.qr-card{padding:8px}.qr-card span{font-size:12px}}
+
   footer{
     text-align:center;color:var(--ink-3);font-size:12px;
     padding:26px 16px calc(30px + env(safe-area-inset-bottom));
@@ -240,7 +250,7 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="data.js?v=6"></script>
+<script src="data.js?v=7"></script>
 <script>
 /* ============================================================
    只改下面这一段，就能换成你自己的店
